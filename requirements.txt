@@ -1,7 +1,6 @@
-telethon
-aiohttp
-jdatetime
-Pillow
-beautifulsoup4
-requests
-pysocks
+telethon>=1.34.0
+aiohttp>=3.9.0
+jdatetime>=4.1.0
+Pillow>=10.1.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
